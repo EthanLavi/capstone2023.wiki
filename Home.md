@@ -1,6 +1,6 @@
 Welcome to the capstone2023 wiki!
 
-This wiki documents the process of training and exporting the model.
+This wiki documents the process of manual data collection, as well as training and exporting the model.
 
 ### Manual data collection
 
